@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Müəllim Dəyərləndirmə</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="title">🎓 Müəllimlərin qiymətləndirnı sistemi</h1>
+  <p class="subtitle">Müəllimini seç</p>
+
+  <div class="teachers-container">
+    <!-- Öğretmen 1 -->
+    <div class="teacher-card" onclick="selectTeacher('ogretmen1')">
+      <img src="https://i.pravatar.cc/150?img=12" alt="Öğretmen 1" />
+      <h2>Səltənət Muxtarlı</h2>
+      <p>Orta bal: <span id="avg-ogretmen1">-</span>/10</p>
+    </div>
+
+    <!-- Öğretmen 2 -->
+    <div class="teacher-card" onclick="selectTeacher('ogretmen2')">
+      <img src="https://i.pravatar.cc/150?img=47" alt="Öğretmen 2" />
+      <h2>Xanım Xanım</h2>
+      <p>Orta bal: <span id="avg-ogretmen2">-</span>/10</p>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
